@@ -1,0 +1,3 @@
+streamlit>=1.42,<2
+youtube-transcript-api>=1.2,<2
+# Optional audio transcription: python -m pip install faster-whisper

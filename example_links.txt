@@ -1,0 +1,30 @@
+01 - AI-Assisted Software Development
+https://youtu.be/un6FO9eWxoc
+02 - What is AI-Assisted Software Development?
+https://youtu.be/AUph0HSYdOY
+03 - What is Vibe Coding Loop?
+https://youtu.be/29Lh3yX99Xo
+04 - Tools Landscape
+https://youtu.be/KOmu8Ci9X_M
+05 - Course Roadmap
+https://youtu.be/l3fGHb8b3Co
+06 - What is Software Development Life Cycle?
+https://youtu.be/psWRlaw4NiY
+07 - Life Cycle Stages and Deliverables
+https://youtu.be/JZbrOXf0kE8
+08 - Roles in a Software Team
+https://youtu.be/1EogPvv9r1w
+09 - Agile vs Waterfall Models
+https://youtu.be/ae1pBuShBRg
+10 - Using AI at Every Stage
+https://youtu.be/wrKzwKsTPOA
+11 - Chat Assistant Overview
+https://youtu.be/GCwD5Mx5Vpk
+12 - Prompting Fundamentals
+https://youtu.be/bb06YBK7j34
+13 - From Prompting to Prototype
+https://youtu.be/cBA6nWw31i0
+14 - Testing and Improving the Prototype
+https://youtu.be/aL3_VqZZBk0
+15 - Analyzing Project Requirements Through Chat
+https://youtu.be/o9RMg1DwsNI
